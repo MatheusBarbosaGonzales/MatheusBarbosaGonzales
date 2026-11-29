@@ -8,7 +8,7 @@
 <img align="left" alt="C#" width="30px" style="padding-left:5px;" src="https://github.com/devicons/devicon/blob/v2.16.0/icons/csharp/csharp-plain.svg"/>
 <img align="left" alt="DotNet" width="30px" style="padding-left:5px;" src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Microsoft_.NET_logo.svg"/>
 <img align="left" alt="Java" width="30px" style="padding-left:5px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img align="left" alt="Quarkus" width="30px" style="padding-left:5px;" src="https://github.com/devicons/devicon/blob/v2.16.0/icons/quarkus/quarkus-original.svg"/>
+<img align="left" alt="SpringBoot" width="30px" style="padding-left:5px;" src="https://github.com/devicons/devicon/blob/v2.16.0/icons/spring/spring-original.svg"/>
 <img align="left" alt="TypeScript" width="30px" style="padding-left:5px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
 <img align="left" alt="Git" width="30px" style="padding-left:5px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 <img align="left" alt="Linux" width="30px" style="padding-left:5px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
